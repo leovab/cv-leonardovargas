@@ -1,33 +1,30 @@
-# CV Ejecutivo - Leonardo Vargas Abarca
+# CV web — Leonardo Vargas Abarca
 
-Este es un proyecto web interactivo diseñado para exponer la trayectoria profesional de Leonardo Vargas Abarca mediante una propuesta estética **ejecutiva de alta gama, sobria, formal y elegante**.
+Página personal con la trayectoria profesional de Leonardo Vargas Abarca: gobierno tecnológico regional, automatización y estrategia de IA en banca y servicios financieros.
 
-## 🎨 Características del Diseño
-- **Paleta de Colores**: Un esquema cromático de lujo basado en **Negro Obsidiana** y **Gris Pizarra** con acentos refinados en **Oro Champaña** (en modo claro alterna a **Marfil Cálido** y **Crema**).
-- **Tipografía Editorial**: Uso de **Lora** (Serif elegante) en títulos principales y **Inter** (Sans-serif limpia) en el texto de lectura.
-- **Movimiento Atmosférico**: Animaciones lentas de luces ambientales que flotan en el fondo, brindando profundidad de forma discreta y profesional, sin elementos de código de desarrollador ni partículas ruidosas.
-- **Identidad de Marca**: Monograma ejecutivo ("LV") estilizado en tipografía clásica.
-- **Hoja de Impresión Ejecutiva**: La estructura en `@media print` formatea automáticamente el currículum a una plantilla formal en blanco y negro de dos páginas al generar el PDF.
+Publicada con GitHub Pages: https://leovab.github.io/cv-leonardovargas/
 
-## 🚀 Cómo Iniciar el Proyecto Localmente
+## Contenido del repositorio
 
-1. Abre la Terminal en tu Mac.
-2. Navega al directorio del proyecto:
-   ```bash
-   cd "/Users/leonardovargas/.gemini/antigravity/scratch/cv-leonardo"
-   ```
-3. Inicia el servidor web local de Python:
-   ```bash
-   python3 -m http.server 8000
-   ```
-4. Abre tu navegador favorito y dirígete a:
-   [http://localhost:8000](http://localhost:8000)
+- `index.html`: la página completa (estilos y código incluidos en el mismo archivo, sin librerías externas).
+- `CV_Leonardo_Vargas_Abarca_Ejecutivo.pdf`: CV en español que se descarga desde la página.
+- `Resume_Leonardo_Vargas_Abarca_EN.pdf`: versión en inglés.
 
-## 📄 Descarga de CV en PDF (Alta Calidad)
+## Diseño
 
-1. Haz clic en el botón **"Descargar CV"** en el sitio.
-2. Sigue las instrucciones del modal explicativo:
-   - **Destino**: `Guardar como PDF` (o `Save as PDF`).
-   - **Márgenes**: `Predeterminados` (Escala 100%).
-   - **Ajustes**: Desmarca `Cabeceras y pies de página` para un acabado limpio y asegúrate de marcar `Gráficos de fondo` para mantener la fidelidad de diseño de las etiquetas.
-3. Guarda el archivo resultante en tu computadora.
+- Estética tecnológica en azul marino oscuro con azul eléctrico, lila y coral como acentos.
+- Red animada e interactiva con las seis áreas del rol actual, y una simulación ilustrativa de un flujo de onboarding automatizado.
+- Las animaciones se pausan cuando la sección no está en pantalla y se desactivan si el sistema pide reducir el movimiento.
+- Hoja de impresión en blanco y negro.
+
+## Visibilidad
+
+La página incluye `<meta name="robots" content="noindex">` para que no aparezca en buscadores y se comparta por enlace. Para hacerla visible en Google, borra esa línea de `index.html`.
+
+## Ver la página localmente
+
+```bash
+python3 -m http.server 8000
+```
+
+Luego abre http://localhost:8000
